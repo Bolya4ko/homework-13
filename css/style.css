@@ -188,6 +188,8 @@ body {
 	align-items: center;
 	gap: 12px;
 	transition: box-shadow 0.3s;
+	padding-bottom: 10px;
+	flex-basis: 440px;
 }
 
 .product-card:hover {
